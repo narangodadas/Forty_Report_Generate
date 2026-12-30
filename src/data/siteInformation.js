@@ -250,6 +250,13 @@ export const SITE_INFORMATION = {
     patch:    "7.2.5",
     hardware: "FortiGate 100F",
   },
+  "ADVANTIS IL-TOWER-NAWAN MAWATHA": {
+    ip:       "10.105.10.50",
+    location: "ADVANTIS IL-TOWER-NAWAN MAWATHA",
+    os:       "FortiOS 7",
+    patch:    "7.4.13",
+    hardware: "FortiGate 120G",
+  },
 
   // ── ALUMEX ────────────────────────────────────────────────────────────────────
   "Alumex Ho Makola": {

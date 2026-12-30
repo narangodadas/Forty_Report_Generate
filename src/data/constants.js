@@ -52,6 +52,7 @@ export const CATEGORY_LOCATIONS = {
     "ADV-Cosco",
     "ADV-Logiwiz Kelanimulla",
     "ADV-SLSC",
+    "ADVANTIS IL-TOWER-NAWAN MAWATHA",
   ],
   Alumex: ["Alumex Ho Makola", "Alumex Gonawala", "Alumex Prime"],
   Aventura: ["Aventura"],
